@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hello Mom & Dad 💖</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #fff1c1, #ffe6e6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Comic Sans MS', cursive;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #ff6b6b;
+      border-right: 4px solid #ff6b6b;
+      width: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      animation: typing 3s steps(18) forwards, blink 0.7s infinite;
+      z-index: 2;
+    }
+
+    @keyframes typing {
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .emoji {
+      position: absolute;
+      font-size: 2.2rem;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.85;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hello Mom & Dad 💖</h1>
+
+  <div class="emoji" style="top:15%; left:20%;">🌸</div>
+  <div class="emoji" style="top:70%; left:15%;">🙏</div>
+  <div class="emoji" style="top:25%; left:80%;">💐</div>
+  <div class="emoji" style="top:80%; left:75%;">❤️</div>
+  <div class="emoji" style="top:45%; left:60%;">✨</div>
+
+</body>
+</html>
